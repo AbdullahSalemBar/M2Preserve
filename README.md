@@ -262,5 +262,19 @@ If evaluation fails after all retries, the corresponding outputs are `None`, `[]
 ## Citation
 
 ```bibtex
-
+@inproceedings{barayan-etal-2026-m2preserve,
+    title = "{M}$^2${P}reserve: A Multidimensional Framework for Evaluating Meaning Preservation in Text Simplification",
+    author = "Barayan, Abdullah  and
+      Camacho-Collados, Jose  and
+      Alva-Manchego, Fernando",
+    editor = "Chen, Guanyi  and
+      Perez-Beltrachini, Laura  and
+      van Miltenburg, Emiel",
+    booktitle = "Proceedings of the 19th International Natural Language Generation Conference: Long Papers",
+    month = oct,
+    year = "2026",
+    address = "Utrecht, The Netherlands",
+    publisher = "Association for Computational Linguistics",
+    pages = "113--138",
+}
 ```
