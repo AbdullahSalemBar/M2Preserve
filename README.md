@@ -275,6 +275,8 @@ If evaluation fails after all retries, the corresponding outputs are `None`, `[]
     year = "2026",
     address = "Utrecht, The Netherlands",
     publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.inlg-long.6/",
     pages = "113--138",
+    ISBN = "979-8-89176-498-9",
 }
 ```
